@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>个人介绍 - 简洁页面</title>
+  <style>
+    :root{--bg:#f5f7fb;--card:#ffffff;--accent:#4f46e5;--muted:#6b7280}
+    body{margin:0;font-family:Inter, "Segoe UI", Roboto, "Helvetica Neue", Arial;background:var(--bg);color:#111}
+    .container{max-width:900px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;gap:16px}
+    .avatar{width:88px;height:88px;border-radius:12px;background:linear-gradient(135deg,#c7d2fe,#eef2ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:32px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-top:20px}
+    .row{display:flex;gap:16px;flex-wrap:wrap}
+    .col{flex:1 1 240px}
+    footer{margin-top:20px;color:var(--muted);font-size:14px;text-align:center}
+    a.button{display:inline-block;padding:10px 14px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">JC</div>
+      <div>
+        <h1>简短介绍页面</h1>
+        <p class="lead">欢迎！这是一个演示用的个人介绍网页，简单、响应式且易于扩展。</p>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="row">
+        <div class="col">
+          <h3>关于我</h3>
+          <p>喜欢编程、设计和学习新技术。当前关注前端、可访问性以及可维护的组件化开发。</p>
+        </div>
+        <div class="col">
+          <h3>技能</h3>
+          <ul>
+            <li>HTML / CSS / JavaScript</li>
+            <li>响应式布局与无障碍</li>
+            <li>简单的后端与部署</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" style="margin-top:12px;">
+      <h3>联系</h3>
+      <p>如果想要联系，请通过下面按钮模拟发送消息。</p>
+      <a href="#" class="button" id="contactBtn">发送消息</a>
+    </section>
+
+    <footer class="card" style="margin-top:12px;">
+      <div id="footerText">© <span id="year"></span> 简短介绍页面</div>
+    </footer>
+  </div>
+
+  <script>
+    // 显示当前年份并模拟按钮交互
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('contactBtn').addEventListener('click', function(e){
+      e.preventDefault();
+      alert('谢谢你的留言！（这是一个演示）');
+    });
+  </script>
+</body>
+</html>
